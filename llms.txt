@@ -46,5 +46,6 @@
 
 ## Guides (en)
 
+- [Best IPTV Android: Finnish Channels on Every Screen](https://tilaaiptv.com/en/guides/best-iptv-android/): The best IPTV android service for Finnish viewers delivers Finnish and Nordic channels in HD and 4K via any IPTV player app on Android TV, phones, or tablets. With Tilaa IPTV, you choose one, two, or three simultaneous screens and a subscription from one to twelve months. Setup takes only a few minutes through the Google Play Store, and WhatsApp support is available in Finnish and English.
 
 Last updated: 2026-11-25
