@@ -6,7 +6,7 @@ Usage:
       --crumb "Short name" --tldr "2-3 sentence answer" --source "Label|https://official-help-page" --article /tmp/article.html [--alt other-lang-slug]
 
 The article file is the body only (no <html>, no <h1>; the H1 comes from --h1). English posts live under /en/guides/<slug>/,
-Norwegian posts under /guider/<slug>/.
+Finnish posts under /oppaat/<slug>/.
 Refuses (exit 1, nothing written) when: slug exists, fewer than site.json min_words, no link to the home trunk
 (en: href="/en/", fi: href="/"), no link to the plans page, no external link, an <h1> in the body, the keyword in too many
 headings, an unverifiable claim, a keyword-policy violation (free / playlist / review / box / ...), or QA fails after the build.
@@ -28,7 +28,10 @@ CLAIMS = re.compile(
     r"\d+ ?% of (?:our|all)|guaranteed|99[.,]9|"
     r"de fleste (?:av )?(?:våre )?kunde|kundene våre (?:bruker|velger|sier)|innen \d+ minutter|på under \d+ minutter|samme dag|"
     r"\d+ ?% av (?:våre|alle)|garantert|"
-    r"\b(?:fully |100% )?licensed\b|\blisensiert\b|\bNRK\b.{0,40}(?:included|inkludert|med i)|(?:included|inkludert).{0,40}\bNRK\b")
+    r"useimmat (?:meidän )?asiakk\w*|asiakkaamme (?:käyttävät|valitsevat|sanovat|suosivat)|\d+ minuu?ti\w*|samana päivänä|"
+    r"\d+ ?% (?:asiakk|kaikista)\w*|taattu\w*|takuu\w*|lisensoi\w*|"
+    r"\b(?:fully |100% )?licensed\b|\blisensiert\b|\bNRK\b.{0,40}(?:included|inkludert|med i)|(?:included|inkludert).{0,40}\bNRK\b|"
+    r"\b(?:Yle|MTV3?|Ruutu|C More|Viaplay|Elisa Viihde)\b.{0,40}(?:included|mukana|sisält)")
 
 def fail(msg):
     print("ERROR:", msg)
