@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en" data-site="tilaaiptv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IPTV Linux 2026: set up Finnish channels in 5 steps</title>
+<meta name="description" content="IPTV Linux works with VLC, MPV, and your browser. Learn how to set up Finnish channels on Ubuntu, Fedora, and Raspberry Pi.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://tilaaiptv.com/en/guides/iptv-linux/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="IPTV Linux 2026: set up Finnish channels in 5 steps">
+<meta property="og:description" content="IPTV Linux works with VLC, MPV, and your browser. Learn how to set up Finnish channels on Ubuntu, Fedora, and Raspberry Pi.">
+<meta property="og:url" content="https://tilaaiptv.com/en/guides/iptv-linux/">
+<meta property="og:image" content="https://tilaaiptv.com/assets/og/en-blog-iptv-linux.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Tilaa IPTV">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="IPTV Linux 2026: set up Finnish channels in 5 steps">
+<meta name="twitter:description" content="IPTV Linux works with VLC, MPV, and your browser. Learn how to set up Finnish channels on Ubuntu, Fedora, and Raspberry Pi.">
+<meta name="twitter:image" content="https://tilaaiptv.com/assets/og/en-blog-iptv-linux.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/assets/icons/mark.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+<meta name="theme-color" content="#050E24">
+<link rel="preload" href="/assets/fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=b05c5113">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://tilaaiptv.com/#org", "name": "Tilaa IPTV", "url": "https://tilaaiptv.com/", "logo": "https://tilaaiptv.com/assets/icons/icon-512.png", "areaServed": "FI", "description": "Tilaa IPTV sells IPTV subscriptions with Finnish and Nordic channels in HD to households in Finland, with ordering and support on WhatsApp.", "knowsAbout": ["IPTV", "IPTV Suomi", "IPTV Finland", "Smart TV", "Apple TV", "Android TV", "Fire TV Stick", "EPG"], "contactPoint": {"@type": "ContactPoint", "contactType": "customer support", "availableLanguage": ["fi", "en"], "url": "https://tilaaiptv.com/en/contact/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://tilaaiptv.com/#site", "name": "Tilaa IPTV", "url": "https://tilaaiptv.com/", "inLanguage": ["fi", "en"], "publisher": {"@id": "https://tilaaiptv.com/#org"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tilaaiptv.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://tilaaiptv.com/en/guides/"}, {"@type": "ListItem", "position": 3, "name": "IPTV on Linux", "item": "https://tilaaiptv.com/en/guides/iptv-linux/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "IPTV Linux – how to watch Finnish channels with VLC in 2026", "description": "IPTV Linux works with VLC, MPV, and your browser. Learn how to set up Finnish channels on Ubuntu, Fedora, and Raspberry Pi.", "inLanguage": "en", "datePublished": "2026-12-05", "dateModified": "2026-12-05", "mainEntityOfPage": "https://tilaaiptv.com/en/guides/iptv-linux/", "image": "https://tilaaiptv.com/assets/og/en-blog-iptv-linux.png", "author": {"@type": "Organization", "name": "Tilaa IPTV:n tukitiimi", "url": "https://tilaaiptv.com/en/about/"}, "publisher": {"@id": "https://tilaaiptv.com/#org"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "@id": "https://tilaaiptv.com/en/guides/iptv-linux/#webpage", "url": "https://tilaaiptv.com/en/guides/iptv-linux/", "name": "IPTV Linux 2026: set up Finnish channels in 5 steps", "inLanguage": "en", "isPartOf": {"@id": "https://tilaaiptv.com/#site"}, "dateModified": "2026-12-05", "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".kort", ".facts", "h1"]}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="ticker" aria-hidden="true"><div class="ticker-in"><span>Finnish and Nordic TV in HD</span><span>From €5.83/month</span><span>No contract</span><span>Install help on WhatsApp</span><span>Smart TV, Fire TV, Apple TV and mobile</span><span>Finnish and Nordic TV in HD</span><span>From €5.83/month</span><span>No contract</span><span>Install help on WhatsApp</span><span>Smart TV, Fire TV, Apple TV and mobile</span></div></div>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="/en/" aria-label="Tilaa IPTV, home"><img class="mark" src="/assets/icons/mark.svg" width="36" height="36" alt=""><span class="wm"><b>Tilaa</b><i>IPTV</i><sup>FI</sup></span></a>
+    <nav class="nav" aria-label="Main menu">
+      <a href="/en/iptv-subscription-finland/">Plans</a><a href="/en/best-iptv-finland/">Best IPTV</a><a href="/en/install-iptv/">Install</a><a href="/en/guides/">Guides</a><a href="/en/contact/">Contact</a>
+      <button class="theme" type="button" aria-label="Switch between light and dark mode" data-theme-toggle>
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg>
+      </button>
+      <a class="lang-sw" hreflang="fi" lang="fi" href="https://tilaaiptv.com/" aria-label="Suomeksi">Suomi</a>
+      <a class="btn btn-sm nav-cta" data-track="buy_click" href="https://api.whatsapp.com/send/?phone=32497063717&amp;text=Hi%21%20I%27d%20like%20to%20order%20Tilaa%20IPTV." rel="noopener" target="_blank">Order</a>
+    </nav>
+  </div>
+</header>
+<nav class="crumbs" aria-label="Breadcrumbs"><ol class="wrap"><li><a href="https://tilaaiptv.com/en/">Home</a></li><li><a href="https://tilaaiptv.com/en/guides/">Guides</a></li><li aria-current="page">IPTV on Linux</li></ol></nav>
+<main id="main">
+<section class="page-head"><div class="wrap"><span class="eyebrow">Guide</span><h1>IPTV Linux – how to watch Finnish channels with VLC in 2026</h1><p class="post-meta">Published <time datetime="2026-12-05">December 5, 2026</time> · Updated <time datetime="2026-12-05">December 5, 2026</time></p></div></section><div class="wrap"><article class="prose"><aside class="kort" aria-label="Short answer"><div class="kort-title">Short answer</div><p>IPTV Linux works on any distribution that runs VLC Media Player or a modern browser. Install VLC from your package manager, open Media → Open Network Stream, and paste the address from your subscription welcome message. A single Tilaa IPTV subscription from €15.99 covers all Linux distributions as well as Android, Smart TV, and more.</p></aside><p>Setting up <strong>iptv linux</strong> is simpler than many people expect. Whether you are running Ubuntu, Linux Mint, Fedora, or any other distribution, the same Finnish and Nordic channels that work on a Smart TV or Android phone work just as well on a Linux desktop or laptop. You do not need any special hardware or a separate decoder box.</p><figure class="feature"><img src="/assets/og/en-blog-iptv-linux.webp" width="1200" height="630" loading="lazy" decoding="async" alt="Iptv linux: IPTV Linux – how to watch Finnish channels with VLC in 2026"></figure><nav class="toc" aria-label="Contents"><p class="toc-title">Contents</p><ol><li><a href="#why-linux-is-a-good-choice-for-iptv">Why Linux is a good choice for IPTV</a></li><li><a href="#which-apps-support-iptv-linux">Which apps support iptv linux?</a></li><li><a href="#installing-vlc-for-iptv-on-linux">Installing VLC for IPTV on Linux</a></li><li><a href="#browser-based-playback-on-linux">Browser-based playback on Linux</a></li><li><a href="#internet-speed-and-picture-quality">Internet speed and picture quality</a></li><li><a href="#subscription-plans-and-pricing">Subscription plans and pricing</a></li><li><a href="#using-a-linux-pc-as-a-media-centre">Using a Linux PC as a media centre</a></li><li><a href="#troubleshooting-common-issues">Troubleshooting common issues</a></li><li><a href="#questions-about-iptv-linux">Questions about iptv linux</a></li></ol></nav>
+
+<p>Linux gives you a wide choice of media players, and even a modern browser can serve as an iptv linux client without any extra installation. The most popular route is VLC Media Player, which is free, open-source, and available in the official package repositories of almost every major distribution. This guide explains which players work best, how to get the iptv linux setup running in a few minutes, and what settings give the most stable picture quality.</p>
+
+<h2 id="why-linux-is-a-good-choice-for-iptv">Why Linux is a good choice for IPTV</h2>
+
+<p>One reason people move to iptv linux is that it cuts the cable bill without locking you into another contract. Live television arrives over your existing broadband connection – no dish, no decoder box, and no extra hardware beyond the computer you already own. You simply open your media player, choose a channel, and watch on your own schedule.</p>
+
+<p>All the channels in a <a href="/en/">IPTV Finland</a> subscription are available in HD, and some channels broadcast in 4K where the original transmission supports it. A TV guide (EPG) is built into the player or the web interface, so you can see what is on now and what comes next without switching to a phone or a separate screen.</p>
+
+<p>Linux users are often comfortable with the command line, which makes the installation process fast and straightforward. That said, you do not need to touch the terminal at all if you prefer not to. VLC is available in graphical software centres on most popular distributions, and the stream address you receive after ordering goes directly into the player's menu.</p>
+
+<p>Another advantage is that an iptv linux setup scales easily across different types of hardware. The same approach works on a powerful desktop, an ageing laptop, a Raspberry Pi media centre, or even a Chromebook with Linux enabled. If the machine can run a browser or VLC, it can watch live television.</p>
+
+<h2 id="which-apps-support-iptv-linux">Which apps support iptv linux?</h2>
+
+<p>The most reliable choice for iptv linux is <a href="https://www.videolan.org/vlc/" target="_blank" rel="noopener">VLC Media Player</a>. It is maintained by a large volunteer community, it is available in the official repositories of Debian, Ubuntu, Fedora, Arch Linux, Raspberry Pi OS, and most other distributions, and it handles the stream format used by IPTV services without any additional plugins or codecs.</p>
+
+<p>MPV is a lightweight alternative that runs well on older hardware or minimal Linux installations. It plays iptv linux streams just as reliably as VLC, though its user interface is intentionally simple and suits users who are comfortable with the terminal. For a friendlier graphical experience, Celluloid – also known as GNOME MPV – wraps MPV in a full window and is available as a Flatpak on most distributions.</p>
+
+<p>If you prefer not to install a dedicated player, Firefox and Chromium on Linux can open IPTV web interfaces directly. This is especially convenient on Chromebooks with Linux enabled or on managed office machines where installing packages requires administrator rights. The web player shows the same channels and EPG as a standalone app.</p>
+
+<p>Smplayer is another option based on MPV that offers a more traditional media-player look with a toolbar and menu bar. It is available in the repositories of most popular distributions and handles IPTV streams via the Open URL option in the File menu, the same way VLC does.</p>
+
+<h2 id="installing-vlc-for-iptv-on-linux">Installing VLC for IPTV on Linux</h2>
+
+<p>VLC installs from the standard package manager on every major distribution. On Ubuntu and Linux Mint, open a terminal and type <code>sudo apt install vlc</code>. On Fedora, use <code>sudo dnf install vlc</code>. On Arch Linux, use <code>sudo pacman -S vlc</code>. If you prefer not to use the terminal, the Software Center application on Ubuntu and Mint lists VLC and installs it with a single click.</p>
+
+<p>Once VLC is installed and running, the iptv linux setup is essentially complete. Go to <strong>Media → Open Network Stream</strong>, paste the stream address sent to you on WhatsApp after payment, and click Play. Your login credentials and stream details are specific to your subscription, so keep them private and do not share them with other households.</p>
+
+<p>VLC remembers recently opened streams, so the next time you open the same channel you can find it under <strong>Media → Recent Media</strong> without typing the address again. This makes day-to-day use as quick as opening any other video application. You can also save a channel as a bookmark inside VLC's playlist panel for even faster access.</p>
+
+<p>On some distributions, VLC may not be in the main repository but is available as a Snap or Flatpak. The Snap version from the Ubuntu Software Store works just as well as the repository version for iptv linux streaming purposes.</p>
+
+<h2 id="browser-based-playback-on-linux">Browser-based playback on Linux</h2>
+
+<p>A modern browser such as Firefox or Chromium on Linux can open the web player for IPTV services that offer one. Browser-based iptv linux playback requires no installation beyond the browser you already use, and the EPG guide works the same way as in a standalone player – you can see the current and upcoming programmes for each channel without leaving the browser tab.</p>
+
+<p>The main trade-off is that browser playback can use slightly more CPU than a native player like VLC, which matters on older or low-powered hardware. On a modern laptop or desktop, the difference is not noticeable in practice. On a Raspberry Pi 3 or an older single-board computer, VLC with hardware decoding enabled is typically the more efficient route.</p>
+
+<p>Chromebooks that have Linux (Crostini) turned on can use both options: a native VLC installation inside the Linux environment or a standard Chrome tab with the web player. Either approach works well on a Chromebook with a decent internet connection, and many users find the browser tab simpler to manage day to day.</p>
+
+<h2 id="internet-speed-and-picture-quality">Internet speed and picture quality</h2>
+
+<p>HD channels need at least 10 Mbit/s per screen for smooth playback. For 4K channels, the recommendation is 25 Mbit/s per screen. A standard Finnish fibre or cable connection easily handles iptv linux on a single screen, and most home connections can support two or three screens simultaneously without any trouble.</p>
+
+<p>A wired Ethernet connection gives the most consistent result, especially for 4K. Wi-Fi works well in most homes as long as the router is in the same room or nearby. If you see occasional short freezes, the first step is to check whether other devices on the network are doing large file transfers at the same time – pausing those usually solves the problem immediately.</p>
+
+<p>For the best iptv linux experience on Wi-Fi, connecting the computer to the 5 GHz band instead of 2.4 GHz reduces interference and delivers a more stable stream. If the router is far from the television room, a powerline adapter or a Wi-Fi access point placed closer to the viewing area can make a noticeable difference.</p>
+
+<h2 id="subscription-plans-and-pricing">Subscription plans and pricing</h2>
+
+<p>A Tilaa IPTV subscription lets you choose how many screens watch at the same time – 1, 2, or 3 – and how long the subscription runs: 1, 3, 6, or 12 months. All plans include the same channels and picture quality. There is no automatic renewal, and no contract ties you in after the period ends.</p>
+
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table 1, scrollable sideways">
+<table>
+  <thead>
+    <tr>
+      <th>Screens</th>
+      <th>1 month</th>
+      <th>3 months</th>
+      <th>6 months</th>
+      <th>12 months</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1 screen</td>
+      <td>€15.99</td>
+      <td>€30.99</td>
+      <td>€45.99</td>
+      <td>€69.99</td>
+    </tr>
+    <tr>
+      <td>2 screens</td>
+      <td>€23.99</td>
+      <td>€49.99</td>
+      <td>€69.99</td>
+      <td>€119.99</td>
+    </tr>
+    <tr>
+      <td>3 screens</td>
+      <td>€32.99</td>
+      <td>€69.99</td>
+      <td>€94.99</td>
+      <td>€169.99</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+<p>The 12-month single-screen plan works out to €5.83 per month. If more than one person in the household wants to watch a different channel at the same time, the two- or three-screen plans allow that. Each screen can be a different device, so your Linux machine and an Android phone or Smart TV can both be active under the same subscription at the same time.</p>
+
+<p>See the full <a href="/en/iptv-subscription-finland/">IPTV subscription plans</a> page for a complete overview before you order. Payment is accepted by Visa, Mastercard, Maestro, Apple Pay, Google Pay, and PayPal. Customers from other EU countries can also pay by SEPA, iDEAL, Bancontact, or giropay.</p>
+
+<h2 id="using-a-linux-pc-as-a-media-centre">Using a Linux PC as a media centre</h2>
+
+<p>Connecting a Linux laptop or desktop to a television over HDMI makes an excellent media centre. VLC runs in full-screen mode on the TV and responds to a keyboard, wireless mouse, or media remote. The EPG guide lets you browse channels without picking up your phone. This kind of iptv linux setup is especially popular with users who have an older laptop that is no longer fast enough for general computing but handles HD streaming without any difficulty.</p>
+
+<p>A Raspberry Pi 4 running Raspberry Pi OS is another common choice for a living-room media centre. VLC is in the standard repositories, the Pi 4 handles HD channels smoothly over a wired connection, and the small board fits behind a television without cables everywhere. For 4K channels on the Pi, enable hardware-accelerated decoding in VLC's Input/Codecs preferences to keep CPU usage low and the picture smooth.</p>
+
+<p>When using Linux as a media centre, setting VLC to open in full-screen by default saves a step each session. Go to <strong>Tools → Preferences → Interface</strong> and tick the option to start in full-screen. Combined with the recent media list, the whole experience becomes comparable to a Smart TV app: open VLC, pick a channel, and watch.</p>
+
+<p>For further setup tips that apply equally to Windows and Linux, see the <a href="/en/guides/iptv-app-pc/">IPTV app for PC guide</a>, which covers audio output settings, multiple monitor setups, and how to handle widescreen and 4K displays.</p>
+
+<h2 id="troubleshooting-common-issues">Troubleshooting common issues</h2>
+
+<p>If channels buffer every few seconds, the network cache in VLC may need adjusting. Go to <strong>Tools → Preferences → Input / Codecs</strong> and increase the network caching value from the default 1000 ms to 3000–5000 ms. This gives VLC a larger buffer to absorb short variations in connection speed and smooths out most iptv linux streaming interruptions without any other changes.</p>
+
+<p>A black video screen with audio playing usually indicates a hardware-decoding conflict. In VLC, go to <strong>Tools → Preferences → Input / Codecs → Hardware-accelerated decoding</strong> and try switching between Automatic and Disabled. Intel, AMD, and Nvidia graphics handle decoding differently, so testing both settings takes only a moment and resolves the issue in most cases.</p>
+
+<p>If you are using VLC as a Snap or Flatpak and the stream will not open, check whether the application has network access permissions. On Ubuntu, Snap apps sometimes need network access granted manually through the Software Store or via the command line with <code>sudo snap connect vlc:network</code>.</p>
+
+<p>If a channel simply will not load after checking VLC settings, verify that your subscription is still active and that you have copied the full stream address correctly. The iptv linux support team is available on WhatsApp in Finnish and English and can confirm your credentials and walk through any remaining issue with you.</p>
+
+<p>For answers to general questions about devices, plans, and payment, the <a href="/en/faq/">FAQ page</a> covers the most common topics across all platforms including Linux, Windows, and mobile.</p>
+
+<div class="post-cta"><strong>Start watching on Linux today</strong>Order your Tilaa IPTV subscription and get your login details sent on WhatsApp. <a data-track="buy_click" href="https://api.whatsapp.com/send/?phone=32497063717&amp;text=Hi%21%20I%20read%20about%20iptv%20linux%20and%20would%20like%20to%20order." rel="noopener" target="_blank">Order on WhatsApp</a></div>
+
+<h2 id="questions-about-iptv-linux">Questions about iptv linux</h2>
+
+<h3>Does iptv linux work on all distributions?</h3>
+<p>Yes, iptv linux works on any distribution that can run VLC Media Player or a modern browser – including Ubuntu, Debian, Linux Mint, Fedora, Arch Linux, and Raspberry Pi OS. If your distribution's package manager includes VLC, you have everything you need to watch live channels. The stream address and login details you receive on WhatsApp after payment work the same way on every platform.</p>
+
+<h3>Can I watch on more than one screen at the same time?</h3>
+<p>Your subscription determines how many simultaneous screens are allowed: 1, 2, or 3. Each screen can be a different device, so your Linux laptop and an Android phone or Smart TV can be active at the same time under the same plan. All screens in a plan share the same set of channels and picture quality, with no difference between devices.</p>
+
+<h3>What should I do if VLC cannot open the stream?</h3>
+<p>First, make sure you are copying the full stream address exactly as it was sent to you on WhatsApp. Check that your subscription has not expired and that you have not exceeded the number of simultaneous screens your plan allows. If the problem continues, contact support on WhatsApp and mention that you are using VLC on Linux – the team can confirm your credentials and check whether the stream address needs updating.</p>
+
+<h3>Is there a dedicated IPTV app for Linux?</h3>
+<p>There is no single dedicated IPTV application that covers all Linux distributions the way dedicated apps exist for Android, Apple TV, or Fire TV Stick. VLC and MPV are the most reliable options because they are well-maintained and available in official repositories. Some newer dedicated IPTV players for Linux are available as Flatpaks, but VLC remains the most tested and widely supported choice for iptv linux across all hardware types.</p>
+
+<h3>Which payment methods are accepted?</h3>
+<p>Payment is accepted by Visa, Mastercard, Maestro, Apple Pay, Google Pay, and PayPal. Customers from other EU countries can also use SEPA, iDEAL, Bancontact, or giropay. You order and pay through WhatsApp, and your login details are sent there after payment is confirmed. There is no automatic renewal, so you are charged only for the period you choose when ordering.</p>
+<aside class="sources" aria-label="Sources and official help pages"><p class="sources-h">Sources and official help pages</p><ul><li><a href="https://www.videolan.org/vlc/" target="_blank" rel="noopener">VLC Media Player</a></li></ul></aside><aside class="author" aria-label="About the author"><img class="author-pic" src="/assets/icons/mark.svg" width="56" height="56" alt=""><div><p><strong>Tilaa IPTV:n tukitiimi</strong></p><p>The guides are written by the Tilaa IPTV support team, the same people who answer on WhatsApp. Settings and app features are checked against the manufacturers' own help pages, and we correct the text when something changes. <a href="https://tilaaiptv.com/en/about/#how-we-write">How we write the guides</a>.</p></div></aside><nav class="pn" aria-label="More guides"><a class="prev" href="https://tilaaiptv.com/en/guides/iptv-iphone/" rel="prev"><small>Previous guide</small>IPTV iPhone: how to watch Finnish channels on your phone</a></nav></article></div>
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <a class="brand brand-foot" href="/en/" aria-label="Tilaa IPTV, home"><img class="mark" src="/assets/icons/mark.svg" width="36" height="36" alt=""><span class="wm"><b>Tilaa</b><i>IPTV</i><sup>FI</sup></span></a>
+      <p class="foot-note">IPTV subscriptions with Finnish and Nordic channels in HD. Order and support on WhatsApp.</p>
+      <dl class="foot-contact">
+        <dt>WhatsApp</dt><dd><a data-track="buy_click" href="https://api.whatsapp.com/send/?phone=32497063717&amp;text=Hi%21%20I%27d%20like%20to%20order%20Tilaa%20IPTV." rel="noopener" target="_blank">+32 497 06 37 17</a></dd>
+      </dl>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="/en/iptv-subscription-finland/">IPTV plans and prices</a><a href="/en/best-iptv-finland/">Best IPTV in Finland</a><a href="/en/install-iptv/">Install IPTV</a><a href="/en/faq/">FAQ</a><a href="/en/guides/">Guides</a><a href="/en/about/">About us</a><a href="/en/contact/">Contact</a><a href="/en/terms/">Terms</a><a href="/en/privacy/">Privacy policy</a><a href="/en/cookies/">Cookies and statistics</a>
+    </nav>
+  </div>
+  <p class="wrap foot-legal">Tilaa IPTV is an independent service with no affiliation to the TV companies, apps or manufacturers mentioned on this site. The channel line-up can change over time. © 2026 Tilaa IPTV</p>
+</footer>
+<a class="wa-float" data-track="buy_click" href="https://api.whatsapp.com/send/?phone=32497063717&amp;text=Hi%21%20I%27d%20like%20to%20order%20Tilaa%20IPTV." rel="noopener" target="_blank" aria-label="Order on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3z"/></svg>Order on WhatsApp</a>
+<a class="form-float" data-form-jump data-track="form_jump" href="/en/contact/" aria-label="Write to us in the contact form"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg><span>Write to us</span></a>
+<aside aria-label="Order"><a class="sticky-cta" data-track="buy_click" href="https://api.whatsapp.com/send/?phone=32497063717&amp;text=Hi%21%20I%27d%20like%20to%20order%20Tilaa%20IPTV." rel="noopener" target="_blank">Order via WhatsApp <span>from €5.83/month</span></a></aside>
+<div class="consent" role="dialog" aria-live="polite" aria-label="Statistics" hidden data-consent>
+  <p>We would like to count visits and clicks to improve the site. No cookies, no ad trackers. <a href="/en/cookies/">Read more</a></p>
+  <div class="consent-btns">
+    <button class="btn btn-sm btn-line" type="button" data-consent-choice="no">No thanks</button>
+    <button class="btn btn-sm" type="button" data-consent-choice="yes">Accept</button>
+  </div>
+</div>
+<script src="/assets/site.js?v=4b365f3f" defer></script>
+</body>
+</html>
