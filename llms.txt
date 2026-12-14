@@ -30,6 +30,7 @@
 
 ## Guides (fi)
 
+- [IPTV pätkii – mistä se johtuu ja kuinka korjaat sen?](https://tilaaiptv.com/oppaat/iptv-patkii/): IPTV pätkii useimmiten huonon internetyhteyden tai Wi-Fi-signaalin vuoksi. Korjaa ongelma testaamalla internetnopeuden, vaihtamalla langattomasta langalliseen yhteyteen ja tyhjentämällä sovelluksen välimuisti. HD-lähetyksiin tarvitaan vähintään 10 Mbit/s ja 4K:lle 25 Mbit/s per ruutu.
 
 ## Pages (en)
 
